@@ -2,8 +2,6 @@
 
 An inventory management web application extended with **machine-learning demand forecasting**. Instead of a fixed "reorder when fewer than N units" rule, the system learns each product's sales pattern, predicts the next 7 days of demand, and turns that forecast into a **dynamic reorder point** with proactive reorder alerts.
 
-Project-II (7th semester, B.Tech CSE), CGC College of Engineering, Landran, affiliated to IKG Punjab Technical University.
-
 ## Features
 
 **Inventory core**
